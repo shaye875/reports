@@ -18,7 +18,7 @@ export async function checkIfWriteReport(report){
         threatLevel:report.threatLevel,
         description:report.description,
         timestamp:new Date(),
-        confirm:report.confirmed
+        confirmed:report.confirmed
     })
     return result
 }
